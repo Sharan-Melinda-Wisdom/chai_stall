@@ -32,10 +32,7 @@ def initialize_database():
         cur.execute("""
             INSERT INTO menu (name, price)
             VALUES
-            ('Masala Chai', 15),
-            ('Ginger Chai', 20),
-            ('Elaichi Chai', 20),
-            ('Samosa', 15)
+            ('Masala Chai', 15),('Ginger Chai', 20),('Elaichi Chai', 20),('Samosa', 15),('Filter Coffee', 25)
         """)
 
     conn.commit()
